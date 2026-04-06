@@ -1,0 +1,18 @@
+# Environments
+action_env/
+__pycache__/
+
+# Dataset & Large Files
+data/
+*.mp4
+*.avi
+frames/
+features/
+
+# Models & Secret Sauce
+models/
+model/
+model.zip
+*.pb
+*.keras
+*.tflite
