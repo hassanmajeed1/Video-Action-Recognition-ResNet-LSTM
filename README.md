@@ -13,12 +13,9 @@ The trained deep learning model predicts the most probable human action from raw
 
 ## Demo :
 
-<video src="PASTE_YOUR_GITHUB_VIDEO_LINK_HERE.mp4" controls="controls" style="max-width: 1000px;" autoplay="autoplay">
+<video src="https://github.com/user-attachments/assets/d892da38-97c9-49a9-a0db-896a8960a850" controls="controls" style="max-width: 1000px;" autoplay="autoplay">
 </video>
 
-*Note: Drag and drop your demo video in the edit mode of this README to generate the video link, then paste the link in the `src` attribute above.*
-
----
 
 ## Introduction
 
@@ -143,21 +140,15 @@ The model was rigorously evaluated on the test set, achieving an impressive **99
 
 **1. Confusion Matrix** Demonstrates the model's robust classification capability across all 15 diverse action classes.
 
-\<p align="left"\>
-\<img src="assets/confusion\_matrix.png" width="800" /\>
-\</p\>
+![Confusion Matrix](assets/confusion_matrix.png)
 
 **2. Model Convergence** Training and validation curves proving stable learning and effective prevention of overfitting via Early Stopping and Dropout layers.
 
-\<p align="left"\>
-\<img src="assets/training\_curves.png" width="800" /\>
-\</p\>
+![Training Curves](assets/training_curves.png)
 
 **3. Under the Hood: Feature Matrix** Visual representation of ResNet50 extracting 2048-dimensional features across the 16 temporal frames.
 
-\<p align="left"\>
-\<img src="assets/feature\_visualization.png" width="800" /\>
-\</p\>
+![Feature Visualization](assets/feature_visualization.png)
 
 -----
 
